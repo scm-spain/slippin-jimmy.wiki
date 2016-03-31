@@ -96,7 +96,7 @@ incremental_tables:
         sqoop_options:
             split-by: Id
             where: "CONVERT(date, insertDate) = CONVERT(date, '${initDate}')"
-            map-column-hive: dateHit=timestamp,ListId=bigint,WASAdId=bigint
+            map-column-hive: insertDate=timestamp,Id=bigint
         column_definition:
             partition_column: insertDate_partition
             column_split: Id
